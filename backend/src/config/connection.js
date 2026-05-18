@@ -7,4 +7,4 @@ const pool = mysql.createPool({
     password: process.env.DB_PASS,
     database: process.env.DB_NAME
 })
-modeule.exports = pool.promisse();
+module.exports = pool.promise();

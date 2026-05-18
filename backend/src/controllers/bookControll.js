@@ -1,6 +1,6 @@
 const db = require('../config/connection');
 
-exports.liatarLivros = async (req, res) => {
+exports.getBooks = async (req, res) => {
     try {
         const [rows] = await db.query(
             "SELECT * FROM livros"
